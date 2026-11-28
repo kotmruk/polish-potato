@@ -183,9 +183,9 @@ http://88.212.15.50/live/mb_hits/index.m3u8
 https://dash2.antik.sk/live/test_360_tunebox_medium_atk/playlist.m3u8
 
 #EXTINF:-1 tvg-id="NutaTV.pl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/48/NutaTVHD-Logo.png" group-title="Muzyka",Nuta TV
-#EXTVLCOPT:http-referrer=https://hls2eu.sweet.tv/stream/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36 Avast/152.0.0.0
-https://hls2eu.sweet.tv/stream/cjg27farwkq4y63rk34qvmxqbm2pqarmy9wsjakhx7ki7shx7hiu8k2a76azjcumtpiisxd7h82uhc7jrnz67wmy2c5ude7nfi86c2d9h65ek3deqra7qhjk3kexnp8gny5spx7ur3bvt7v72ipesdpnmj9ggs849hb8zd9vva53ighgp5k3fy39wp5ic===.m3u8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://hls1eu.sweet.tv/stream/gcynwwckxma3c3s87uepecj7wf6ncz3heag6pxb8pvkc6n24fnvig7bv3au4dmsh7m98fv24syuwx7eapcp5zacbtg9ikmbg3xeqakvhxp8qjww2wywv4vcdev6d8cykn5ws9y6nh5v66w434pmt8zxg3tpu6fhphsveyu9pivtzarwwzes93ycsvh89y===.m3u8
+https://hls1eu.sweet.tv/stream/gcynwwckxma3c3s87uepecj7wf6ncz3heag6pxb8pvkc6n24fnvig7bv3au4dmsh7m98fv24syuwx7eapcp5zacbtg9ikmbg3xeqakvhxp8qjww2wywv4vcdev6d8cykn5ws9y6nh5v66w434pmt8zxg3tpu6fhphsveyu9pivtzarwwzes93ycsvh89y===.m3u8===.m3u8
 
 #EXTINF:-1 tvg-id="NutaGold.pl" tvg-logo="https://i.imgur.com/BEs160o.png" group-title="Muzyka",Nuta Gold
 #EXTVLCOPT:http-referrer=https://hls2eu.sweet.tv
