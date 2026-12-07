@@ -258,26 +258,3 @@ document.getElementById("groupFilter").addEventListener("change",renderChannels)
 </script>
 </body>
 </html>
-'''
-(root/"index.html").write_text(html, encoding="utf-8")
-(root/"README.md").write_text("""# Cyfrowy Żulsat 2.0
-
-Statyczny portal do GitHub Pages.
-
-## Funkcje
-- nawigacja między sekcjami bez przeładowania strony
-- ŻabTV pobiera `tv.m3u` z `kotmruk/polish-potato`, parsuje kanały i umożliwia filtrowanie
-- odtwarzanie HLS przez hls.js i DASH przez dash.js (zależne od CORS/DRM/dostępności źródła)
-- bezpośrednie linki do aktualnej i archiwalnych playlist
-- ŻabSearch przekazuje zapytania do FrogFind
-
-## Publikacja
-Wgraj `index.html` do głównego katalogu repozytorium i włącz GitHub Pages dla gałęzi `main`, katalog `/ (root)`.
-
-## Do uzupełnienia
-Nie znaleziono w dostępnych materiałach dokładnych linków MediaFire do folderu piosenek i reklam. Nie wpisano fikcyjnych adresów.
-""", encoding="utf-8")
-zip_path=Path("/mnt/data/cyfrowy-zulsat-2.0.zip")
-with zipfile.ZipFile(zip_path,"w",zipfile.ZIP_DEFLATED) as z:
-    for f in root.iterdir(): z.write(f,arcname=f.name)
-print("Created", zip_path, "HTML bytes:", (root/"index.html").stat().st_size)
