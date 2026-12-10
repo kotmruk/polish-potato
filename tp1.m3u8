@@ -1,7 +1,9 @@
 #EXTM3U
+#EXTVLCOPT:http-referrer=https://telewizjaonline.pl
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36 Avast/152.0.0
 #EXTINF:4,
-https://cdndai.pl/tvp1hd/index.m3u8
+https://cdndai.pl/tvp1hd/index.m3u8?&userid=93otj&deviceid=Browser&vendorid=Simplay
 #EXTINF:4,
-https://cdndai.pl/tvp1hd/index.m3u8
+https://cdndai.pl/tvp1hd/index.m3u8?&userid=93otj&deviceid=Browser&vendorid=Simplay
 #EXTINF:4,
-https://cdndai.pl/tvp1hd/index.m3u8
+https://cdndai.pl/tvp1hd/index.m3u8?&userid=93otj&deviceid=Browser&vendorid=Simplay
