@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <title>DARMOWE ZDJĘCIA PTOSZKÓW 100% LEGIT</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      user-select: none;
+    }
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      font-family: 'Comic Sans MS', 'Chalkboard SE', sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      background: #111;
+      color: #fff;
+    }
+    #bait {
+      cursor: pointer;
+      padding: 40px;
+      border: 5px dashed #34eb7d;
+      border-radius: 20px;
+      background: #222;
+      transition: transform 0.1s;
+    }
+    #bait:hover {
+      transform: scale(1.05);
+    }
+    .bird {
+      font-size: 120px;
+      display: block;
+      animation: spin 2s linear infinite;
+    }
+    #chaos-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      z-index: 9999;
+    }
+    #runaway-btn {
+      position: absolute;
+      padding: 15px 30px;
+      font-size: 20px;
+      font-weight: bold;
+      background: red;
+      color: yellow;
+      border: 4px solid white;
+      cursor: pointer;
+    }
+    @keyframes spin {
+      100% { transform: rotate(360deg); }
+    }
+    @keyframes shake {
+      0% { transform: translate(5px, 5px) rotate(0deg); }
+      25% { transform: translate(-5px, -10px) rotate(-3deg); }
+      50% { transform: translate(-10px, 5px) rotate(3deg); }
+      75% { transform: translate(10px, 10px) rotate(-1deg); }
+      100% { transform: translate(5px, -5px) rotate(1deg); }
+    }
+    .shaking {
+      animation: shake 0.15s infinite;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Ekran startowy (przynęta wymagana do odblokowania Audio/Fullscreen/Popupów) -->
+  <div id="bait">
+    <span class="bird">🐦</span>
+    <h1>Siemano kolano!</h1>
+    <h2>Kliknij w ptoszka albo wciśnij SPACJĘ, żeby odebrać darmowego ptaka!</h2>
+  </div>
+
+  <!-- Ekran właściwego chaosu -->
+  <div id="chaos-overlay" class="shaking">
+    <h1 id="taunt-text" style="font-size: 4vw; text-shadow: 3px 3px 0 #000;">NIE UCIEKNIESZ! 🐦</h1>
+    <button id="runaway-btn">ZAMKNIJ STRONĘ (X)</button>
+  </div>
+
+  <script>
+    let activated = false;
+    const popups = [];
+    const taunts = [
+      "BAMBIK ZŁAPANY!",
+      "ALT + F4 NIE DZIAŁA CO?",
+      "PTOSZEK PRZEJĄŁ KONTROLĘ",
+      "NO WEŹ TO WYŁĄCZ!",
+      "KLIKNIJ CZERWONY PRZYCISK HAHA!",
+      "TWÓJ PROCESOR ROBI BRRRRR"
+    ];
+
+    // 1. Blokada wyjścia z karty (komunikat przeglądarki)
+    window.addEventListener('beforeunload', (e) => {
+      e.preventDefault();
+      e.returnValue = 'Na pewno chcesz opuścić ptoszka?';
+      return e.returnValue;
+    });
+
+    // 2. Blokada przycisku Wstecz (zapchanie historii)
+    function trapHistory() {
+      for (let i = 0; i < 50; i++) {
+        history.pushState(null, '', '#ptoszek-' + Math.random());
+      }
+      window.addEventListener('popstate', () => {
+        history.pushState(null, '', '#nie-ma-wyjscia');
+        speak("Nie ma cofania bamboszu!");
+      });
+    }
+
+    // 3. Syntezator mowy
+    function speak(text) {
+      if ('speechSynthesis' in window) {
+        const msg = new SpeechSynthesisUtterance(text);
+        msg.lang = 'pl-PL';
+        msg.rate = 1.4;
+        msg.pitch = 1.8;
+        window.speechSynthesis.speak(msg);
+      }
+    }
+
+    // 4. Generator pisków (Web Audio API)
+    function startAnnoyingAudio() {
+      const AudioCtx = window.AudioContext || window.webkitAudioContext;
+      const ctx = new AudioCtx();
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      
+      osc.type = 'sawtooth';
+      gain.gain.value = 0.25; // Głośność (nie za wysoko, żeby nie uszkodzić głośników)
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+      osc.start();
+
+      setInterval(() => {
+        // Losowe irytujące częstotliwości (jak stary modem / pisk komara)
+        osc.frequency.setValueAtTime(300 + Math.random() * 2500, ctx.currentTime);
+      }, 120);
+    }
+
+    // 5. Otwieranie odbijających się okienek (Hydra)
+    function spawnBouncingWindow() {
+      const w = 320;
+      const h = 220;
+      let x = Math.random() * (screen.availWidth - w);
+      let y = Math.random() * (screen.availHeight - h);
+      let vx = (Math.random() > 0.5 ? 1 : -1) * 12;
+      let vy = (Math.random() > 0.5 ? 1 : -1) * 12;
+
+      const win = window.open('', '', `width=${w},height=${h},left=${x},top=${y}`);
+      if (!win) return;
+
+      win.document.write(`
+        <body style="margin:0;background:yellow;color:red;display:flex;flex-direction:column;justify-content:center;align-items:center;font-family:sans-serif;text-align:center;">
+          <h1>🐦 PTOSZEK!</h1>
+          <p>Zamknij mnie, a pojawią się dwa nowe!</p>
+        </body>
+      `);
+
+      const interval = setInterval(() => {
+        if (win.closed) {
+          clearInterval(interval);
+          spawnBouncingWindow();
+          spawnBouncingWindow();
+          return;
+        }
+        x += vx;
+        y += vy;
+        if (x <= 0 || x + w >= screen.availWidth) vx *= -1;
+        if (y <= 0 || y + h >= screen.availHeight) vy *= -1;
+        try {
+          win.moveTo(x, y);
+          win.focus();
+        } catch (e) {}
+      }, 30);
+
+      popups.push(win);
+    }
+
+    // 6. Pobieranie śmieciowego pliku
+    function triggerFakeDownload() {
+      const blob = new Blob(['Zostałeś sptoszkowany! Pozdro!'], { type: 'text/plain' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `ptoszek_${Math.floor(Math.random() * 9999)}.txt`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+    }
+
+    // 7. Główna funkcja uruchamiająca chaos
+    function unleashHell() {
+      if (activated) {
+        // Kolejne kliknięcia pogarszają sytuację
+        spawnBouncingWindow();
+        triggerFakeDownload();
+        navigator.clipboard?.writeText('KOCHAM PTOSZKI 🐦🐦🐦').catch(() => {});
+        return;
+      }
+      activated = true;
+
+      document.getElementById('bait').style.display = 'none';
+      const overlay = document.getElementById('chaos-overlay');
+      overlay.style.display = 'flex';
+
+      // Fullscreen + uwięzienie kursora
+      document.documentElement.requestFullscreen?.().catch(() => {});
+      document.body.requestPointerLock?.();
+
+      trapHistory();
+      startAnnoyingAudio();
+      triggerFakeDownload();
+      speak("Siemano kolano! Zostałeś sptoszkowany!");
+
+      // Otwórz pierwsze 3 latające okna (wymaga zgody na popupy w przeglądarce)
+      for (let i = 0; i < 3; i++) spawnBouncingWindow();
+
+      // Pętla zmiany kolorów, tytułu karty, tekstów i wibracji
+      setInterval(() => {
+        const randomColor = `hsl(${Math.random() * 360}, 100%, 50%)`;
+        overlay.style.backgroundColor = randomColor;
+        
+        const taunt = taunts[Math.floor(Math.random() * taunts.length)];
+        document.getElementById('taunt-text').innerText = taunt;
+        document.title = (Math.random() > 0.5 ? "🚨 UWAGA 🚨 " : "🐦 PTOSZEK 🐦 ") + taunt;
+
+        // Wibracje na telefonach
+        navigator.vibrate?.([200, 100, 200]);
+      }, 150);
+
+      // Co 4 sekundy syntezator gada coś nowego
+      setInterval(() => {
+        const taunt = taunts[Math.floor(Math.random() * taunts.length)];
+        speak(taunt);
+      }, 4000);
+    }
+
+    // Uciekający przycisk "Zamknij"
+    const runawayBtn = document.getElementById('runaway-btn');
+    runawayBtn.addEventListener('mouseover', () => {
+      const x = Math.random() * (window.innerWidth - runawayBtn.offsetWidth);
+      const y = Math.random() * (window.innerHeight - runawayBtn.offsetHeight);
+      runawayBtn.style.left = `${x}px`;
+      runawayBtn.style.top = `${y}px`;
+    });
+
+    // Wyzwalacze
+    document.addEventListener('click', unleashHell);
+    document.addEventListener('keydown', (e) => {
+      e.preventDefault(); // Blokuje spacje, strzałki itp.
+      unleashHell();
+    });
+  </script>
+</body>
+</html>
