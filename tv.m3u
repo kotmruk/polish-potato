@@ -21,6 +21,12 @@ https://dash4.antik.sk/live/test_tvp_info/playlist.m3u8
 #EXTINF:-1 tvg-id="Polsat.pl" tvg-logo="https://i.imgur.com/xff6zGN.png" group-title="Polska",Polsat
 https://cdn-s-playnow-live.pluscdn.pl/ch/1502600/308/dash/20a18c30/live.mpd
 
+#EXTINF:-1 tvg-id="TVN.pl@SD" tvg-logo="https://i.imgur.com/PeUsth6.png" group-title="Polska",TVN
+http://91.226.96.110:5555/tvn/index.m3u8
+
+#EXTINF:-1 tvg-id="TVN7.pl@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/TVN7_logo_2021.svg/960px-TVN7_logo_2021.svg.png" group-title="Polska",TVN 7
+http://91.226.96.110:5555/tvn7/index.m3u8
+
 #EXTINF:-1 tvg-id="TVPWorld.pl" tvg-logo="https://i.imgur.com/lB4MgRI.png" group-title="Polska",TVP World
 https://dash2.antik.sk/live/test_tvp_world/playlist.m3u8
 
@@ -58,6 +64,9 @@ https://cdn-s-lb2.pluscdn.pl/lv/1533809/392/dash/3de17d4a/live.mpd
 #EXTINF:-1 tvg-id="PolsatNewsPolityka.pl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Polsat_News_Polityka_2024_gradient.svg/960px-Polsat_News_Polityka_2024_gradient.svg.png" group-title="Polska",Polsat News Polityka
 https://lb2-e3-20.pluscdn.pl/lv/1511888/322/dash/52a9b70b/live.mpd
 
+#EXTINF:-1 tvg-id="TVN24.pl@SD" tvg-logo="https://i.imgur.com/zATBgL6.png" group-title="Polska",TVN24
+http://91.226.96.110:5555/tvn24/index.m3u8
+
 #EXTINF:-1 tvg-id="NewsmaxPolska.pl" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYQhiWoUDBumWXNIE45AsgoImD4gkPp9neA80qoDvw&s" group-title="Polska",Newsmax Polska
 #EXTVLCOPT:http-user-agent=Enigma2
 http://91.228.35.249:8001/1:0:19:1C8A:1CE8:71:820000:0:0:0:
@@ -80,11 +89,26 @@ http://57.128.210.196:8080/192/index.m3u8
 #EXTINF:-1 tvg-logo="https://kotmruk.github.io/polish-potato/loga/psf.png" tvg-id="PolsatSportFight.pl" group-title="Polska",Polsat Sport Fight
 http://57.128.210.196:8080/194/index.m3u8
 
+#EXTINF:-1 tvg-id="TVPDokument.pl@SD" tvg-logo="https://i.imgur.com/oQUNtzs.png" group-title="Polska",TVP Dokument
+https://tvpi.bartek.lol/tvpdokument.m3u8
+
+#EXTINF:-1 tvg-id="TVPNauka.pl@SD" tvg-logo="https://i.imgur.com/ga5Z8jf.png" group-title="Polska",TVP Nauka
+https://tvpi.bartek.lol/tvpnauka.m3u8
+
+#EXTINF:-1 tvg-id="TVPHistoria.pl@SD" tvg-logo="https://i.imgur.com/Bc4QZiy.png" group-title="Polska",TVP Historia
+https://tvpi.bartek.lol/tvphistoria.m3u8
+
 #EXTINF:-1 tvg-id="CTVDlaCiebieTV.pl" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIM-vCBRcO8mLh5fN_dRFwrIKuTQ1IHVIci3cceKmNoQ&s=10" group-title="Polska",CTV Dla Ciebie
 http://90.183.52.46:4000/play/a065/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/36/BBC_Brit.png" group-title="Polska",BBC Brit
-http://57.128.231.171:8080/309/index.m3u8
+#EXTINF:-1 tvg-id="TVNStyle.pl@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3f/Tvn_style.png" group-title="Polska",TVN Style
+http://91.226.96.110:5555/tvnstyle/index.m3u8
+
+#EXTINF:-1 tvg-id="TVNTurbo.pl@SD" tvg-logo="https://i.imgur.com/4qtR66S.png" group-title="Polska",TVN Turbo
+http://91.226.96.110:5555/tvnturbo/index.m3u8
+
+#EXTINF:-1 tvg-id="TVNFabula.pl@SD" tvg-logo="https://ocdn.eu/ptv2-images-transforms/1/et0krxsb2dvLW1pZ3JhdGVkL3R2bi1mYWJ1bGEucG5nkpUCZADCw5UCACjCww" group-title="Polska",TVN Fabuła
+http://91.226.96.110:5555/tvnfabula/index.m3u8
 
 #EXTINF:-1 tvg-id="PolsatSeriale.pl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Polsat_Seriale_2021_gradient.svg/500px-Polsat_Seriale_2021_gradient.svg.png" group-title="Polska",Polsat Seriale
 http://57.128.210.196:8080/196/index.m3u8
@@ -159,6 +183,9 @@ https://amg00735-amg00735c57-rakuten-de-10677.playouts.now.amagi.tv/ts-eu-w1-n2/
 #EXTINF:-1 tvg-id="TelewizjaBiznesowa.pl" tvg-logo="https://i.imgur.com/XC7i7ZL.png" group-title="Polska",Telewizja Biznesowa
 https://s-pl-01.mediatool.tv/playout/tbpl-abr/index.m3u8
 
+#EXTINF:-1 tvg-id="Polonia1.pl@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a3/LogoPolonia1.png" group-title="Polska",Polonia 1
+http://edge02.cdn.omxx.net/live/pl/pl/unit/polonia_1/index.m3u8
+
 #EXTINF:-1 tvg-id="AntenaHD.pl" tvg-logo="https://i.imgur.com/obwYQZC.png" group-title="Polska",Antena HD
 http://92.114.85.87:8010/play/a00g/index.m3u8
 
@@ -180,13 +207,14 @@ http://88.212.15.50/live/mb_dance/index.m3u8
 #EXTINF:-1 tvg-id="MusicBoxHits.cz@SD" tvg-logo="https://musicboxhits.com/music_box_hits_logo.png" group-title="Muzyka",Music Box Hits
 http://88.212.15.50/live/mb_hits/index.m3u8
 
+#EXTINF:-1 tvg-logo="https://s.tvp.pl/images/images/8/8/7/uid_887f719cc9c5480cad746e3435e42af4_width_1200_play_0_pos_0_gs_0_height_630.jpeg" group-title="Muzyka",TVP Muzyka i Koncerty
+https://tvpi.bartek.lol/tvpmuzyka.m3u8
+
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/60/360_TuneBox_%28red%29.svg" group-title="Muzyka",360 Tunebox
 https://dash2.antik.sk/live/test_360_tunebox_medium_atk/playlist.m3u8
 
-#EXTINF:-1 tvg-id="NutaTV.pl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/48/NutaTVHD-Logo.png" group-title="Muzyka",Nuta TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://hls1eu.sweet.tv/stream/gcynwwckxma3c3s87uepecj7wf6ncz3heag6pxb8pvkc6n24fnvig7bv3au4dmsh7m98fv24syuwx7eapcp5zacbtg9ikmbg3xeqakvhxp8qjww2wywv4vcdev6d8cykn5ws9y6nh5v66w434pmt8zxg3tpu6fhphsveyu9pivtzarwwzes93ycsvh89y===.m3u8
-https://hls1eu.sweet.tv/stream/gcynwwckxma3c3s87uepecj7wf6ncz3heag6pxb8pvkc6n24fnvig7bv3au4dmsh7m98fv24syuwx7eapcp5zacbtg9ikmbg3xeqakvhxp8qjww2wywv4vcdev6d8cykn5ws9y6nh5v66w434pmt8zxg3tpu6fhphsveyu9pivtzarwwzes93ycsvh89y===.m3u8===.m3u8
+#EXTINF:-1 tvg-id="MusicTVPL.pl@SD" tvg-logo="https://raw.githubusercontent.com/kotmruk/polish-potato/refs/heads/main/loga/nutatv.png" group-title="Polska",Music TV / Nuta.TV
+http://edge02.cdn.omxx.net/live/pl/pl/unit/nuta_tv/index.m3u8
 
 #EXTINF:-1 tvg-id="NutaGold.pl" tvg-logo="https://i.imgur.com/BEs160o.png" group-title="Muzyka",Nuta Gold
 #EXTVLCOPT:http-referrer=https://hls2eu.sweet.tv
@@ -274,6 +302,12 @@ https://daserste-live.ard-mcdn.de/daserste/live/hls/de/master.m3u8
 
 #EXTINF:-1 group-title="Europa" tvg-logo="https://directostv.teleame.com/wp-content/uploads/2020/04/One-TV-Germany-Live-TV-Online.png",One (720p50)
 https://mcdn-one.ard.de/ardone/hls/master.m3u8
+
+#EXTINF:-1 tvg-id="ITVNEurope.pl@SD" tvg-logo="https://i.imgur.com/SotIgxZ.png" group-title="Europa",iTVN Europe
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1724362
+
+#EXTINF:-1 tvg-id="ITVNExtra.pl@SD" tvg-logo="https://i.imgur.com/OvvGzAR.png" group-title="Europa",iTVN Extra
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1724363
 
 #EXTINF:-1 group-title="Europa" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/LTV_logo.svg/500px-LTV_logo.svg.png",Łotwa | LTV1 (1080p)
 https://restreamer.qzz.io/memfs/ee8c7848-8e55-4cd1-b599-36fdd248f1f1.m3u8
