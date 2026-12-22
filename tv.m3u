@@ -347,38 +347,38 @@ http://185.227.34.179:8080/disco-polo-music/index.m3u8
 https://restreamer.qzz.io/memfs/5bfc30f7-2f8b-4031-9761-20088bb916ed.m3u8
 
 #EXTINF:-1 group-title="Japonia" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7fe0-011-400x400.png",NHK G
-https://nhk4.mov3.co/hls/nhk.m3u8
+https://tv-stream-test.daydreamer-json.cc/stream/a7dc7c1d8fb53cc99f9f92e528282578/master.m3u8
 
-#EXTINF:-1 group-title="Japonia" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7fe1-021-400x400.png",NHK E
+#EXTINF:-1 group-title="Japonia" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7fe1-021-400x400.png",NHK E (X)
 https://kotmruk.neocities.org/szczur.ts
 
-#EXTINF:-1 group-title="Japonia" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdl6TDe3NqJBk5ABTRdk2HMaTM2-g4j8f9jseQ8gcdog&s=10",TBS
+#EXTINF:-1 group-title="Japonia" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdl6TDe3NqJBk5ABTRdk2HMaTM2-g4j8f9jseQ8gcdog&s=10",TBS (X)
 https://tbs5.mov3.co/hls/tbs.m3u8
 
-#EXTINF:-1 group-title="Japonia" tvg-logo="https://seekvectorlogo.com/wp-content/uploads/2022/01/tv-asahi-vector-logo.png",TV Asahi
+#EXTINF:-1 group-title="Japonia" tvg-logo="https://seekvectorlogo.com/wp-content/uploads/2022/01/tv-asahi-vector-logo.png",TV Asahi (X)
 https://tvasahi.mov3.co/hls/tvasahi.m3u8
 
-#EXTINF:-1 group-title="Japonia" tvg-logo="https://img1.wikia.nocookie.net/__cb20110422181053/keroroesp/es/images/3/33/TV_Tokyo_logo.png",TV Tokyo
+#EXTINF:-1 group-title="Japonia" tvg-logo="https://img1.wikia.nocookie.net/__cb20110422181053/keroroesp/es/images/3/33/TV_Tokyo_logo.png",TV Tokyo (X)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/143.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://mov3.co/
 https://tvtokyo.mov3.co/hls/tvtokyo.m3u8
 
-#EXTINF:-1 tvg-logo="https://static.tvtropes.org/pmwiki/pub/images/nippon_tv_logo_2014.png" group-title="Japonia",Nippon TV
+#EXTINF:-1 tvg-logo="https://static.tvtropes.org/pmwiki/pub/images/nippon_tv_logo_2014.png" group-title="Japonia",Nippon TV (X)
 https://ntv5.mov3.co/hls/ntv.m3u8
 
-#EXTINF:-1 group-title="Japonia" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7fe4-081-400x400.png",Fuji TV
+#EXTINF:-1 group-title="Japonia" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7fe4-081-400x400.png",Fuji TV (X)
 https://fujitv4.mov3.co/hls/fujitv.m3u8
 
-#EXTINF:-1 group-title="Japonia" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7e87-093-400x400.png",Tokyo MX1
+#EXTINF:-1 group-title="Japonia" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7e87-093-400x400.png",Tokyo MX1 (X)
 https://akariko-bck1.sankuria.sbs/stream/jp/tokyo_mx1/stream-output.m3u8?mode=hls
 
-#EXTINF:-1 group-title="Japonia" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_mmWxxuuzAakNM2qNs4G16Uyh-lblNoAhp41oPOqfWkLQ=s900-c-k-c0x00ffffff-no-rj",Music Japan TV
+#EXTINF:-1 group-title="Japonia" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_mmWxxuuzAakNM2qNs4G16Uyh-lblNoAhp41oPOqfWkLQ=s900-c-k-c0x00ffffff-no-rj",Music Japan TV (X)
 https://akariko-bck1.sankuria.sbs/stream/jp/music_japan_tv/stream-output.m3u8?mode=hls
 
-#EXTINF:-1 tvg-logo="https://iconape.com/wp-content/files/px/285466/svg/animax-logo-logo-icon-png-svg.png" group-title="Japonia",Animax
+#EXTINF:-1 tvg-logo="https://iconape.com/wp-content/files/px/285466/svg/animax-logo-logo-icon-png-svg.png" group-title="Japonia",Animax (X)
 https://srv1.pxfy.dev/?u=DCe0C-WBAOBxDocMHvw8XqCU85Cr5bJqGqnkk97jCF6IzOmkLQOX90dRTH5yJiqbW-P3RNG9i_YhzqDJyVI&exp=1792415825&sig=9dfb77cb6a4afe4d639d9c896de2c1f9f58206958e831490837eddcda4f5c6fa
 
-#EXTINF:-1 tvg-id="kidsstation.jp" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-163-400x400.png" group-title="Japonia",Kids Station TV
+#EXTINF:-1 tvg-id="kidsstation.jp" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-163-400x400.png" group-title="Japonia",Kids Station TV (X)
 https://naori-test.netgenx.site/pxx.php?shk_cid=cs07
 
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/e5/Suspilne_Kultura_%282022%2C_icon%29.svg/revision/latest?cb=20220524135706&path-prefix=es" group-title="Europa",Ukraine | Suspilne Kultura
@@ -408,8 +408,8 @@ https://dash4.antik.sk/live/test_kika_tizen/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/143.0.0.0 Safari/537.36
 https://streamer.nknews.org/tvhls/stream.m3u8
 
-#EXTINF:-1 tvg-id="KoreanCentralTelevision.kp@HD",Korean Central Television (1080i) tvg-logo="https://vignette.wikia.nocookie.net/logopedia/images/e/e4/Korean_central_tv.png/revision/latest?cb=20121202094345" group-title="Azja",KCTV 1080i
-https://tv.intchoson.com/kctv/index.m3u8
+#EXTINF:-1 tvg-id="KoreanCentralTelevision.kp@HD" tvg-logo="https://vignette.wikia.nocookie.net/logopedia/images/e/e4/Korean_central_tv.png/revision/latest?cb=20121202094345" group-title="Azja",KCTV (1080i)
+https://stream.intchoson.com/kctv/main_stream.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/qJyjSR6.png" tvg-id="BelsatTV.pl" group-title="Europa",Биeлcat TV
 https://iptv.prosto.tv/ch171/index.m3u8
