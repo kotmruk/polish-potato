@@ -578,6 +578,9 @@ http://185.227.34.179:8080/jimjam/index.m3u8
 #EXTINF:-1 tvg-id="RMFBaby.pl" tvg-logo="https://kuasark.com/files/stations-logos/radio-rmf-baby.png" group-title="Muzyka",RMF Baby
 http://217.74.72.11:8000/rmf_baby
 
+#EXTINF:-1 group-title="Radio",Voice of Korea
+https://listen7.myradio24.com/69366
+
 #EXTINF:-1 group-title="Radio",Polskie Radio Dzieciom
 https://stream85.polskieradio.pl/live/radio_dzieciom.sdp/chunklist_w842209536.m3u8
 
